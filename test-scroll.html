@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>自动滚动测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .section {
+            margin-bottom: 50px;
+            padding: 20px;
+            border: 1px solid #ddd;
+        }
+        .content-block {
+            height: 500px;
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            border: 1px solid #ccc;
+        }
+        .test-instructions {
+            background-color: #e7f3ff;
+            padding: 15px;
+            border-left: 4px solid #2196F3;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>自动滚动测试页面</h1>
+    
+    <div class="test-instructions">
+        <h2>测试说明</h2>
+        <p>这是一个专门用于测试自动滚动功能的页面。</p>
+        <p><strong>请按照以下步骤测试：</strong></p>
+        <ol>
+            <li>确保您的自动滚动扩展已正确加载</li>
+            <li>打开此页面并在浏览器中点击扩展图标</li>
+            <li>设置滚动速度（建议从50-100开始）</li>
+            <li>点击"开始"按钮</li>
+            <li><strong>观察页面是否开始自动滚动</strong></li>
+        </ol>
+    </div>
+    
+    <div class="section">
+        <h2>第一节 - 测试开始</h2>
+        <p>这是页面的第一部分内容。在这里您可以测试自动滚动功能。</p>
+        <div class="content-block">
+            <h3>内容块 1</h3>
+            <p>这是一个高度为500px的内容块，用于确保页面有足够的滚动空间。</p>
+            <p>如果您能看到页面自动向下滚动，说明扩展功能正常工作。</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>第二节</h2>
+        <p>这是页面的第二部分内容。</p>
+        <div class="content-block">
+            <h3>内容块 2</h3>
+            <p>这是另一个高度为500px的内容块。</p>
+            <p>页面应该继续自动滚动到这一部分。</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>第三节</h2>
+        <p>这是页面的第三部分内容。</p>
+        <div class="content-block">
+            <h3>内容块 3</h3>
+            <p>继续增加页面长度的内容块。</p>
+            <p>自动滚动应该持续进行。</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>第四节</h2>
+        <p>这是页面的第四部分内容。</p>
+        <div class="content-block">
+            <h3>内容块 4</h3>
+            <p>更多内容以确保页面足够长。</p>
+            <p>扩展应该能够正常滚动到页面底部。</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>第五节</h2>
+        <p>这是页面的第五部分内容。</p>
+        <div class="content-block">
+            <h3>内容块 5</h3>
+            <p>这是最后一个内容块。</p>
+            <p>当滚动到底部时，扩展会自动停止。</p>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>测试结果验证</h2>
+        <p><strong>如果功能正常：</strong></p>
+        <ul>
+            <li>点击"开始"后，页面会自动向下滚动</li>
+            <li>滚动速度与设置的数值成正比</li>
+            <li>到达页面底部时自动停止</li>
+            <li>点击"停止"按钮可以随时中断滚动</li>
+        </ul>
+        
+        <p><strong>如果功能不正常，请检查：</strong></p>
+        <ul>
+            <li>扩展是否已正确加载（chrome://extensions/）</li>
+            <li>浏览器控制台是否有错误信息（F12）</li>
+            <li>是否在正确的页面上测试</li>
+            <li>页面是否确实有滚动条</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>故障排除</h2>
+        <p>如果页面没有滚动，请尝试以下步骤：</p>
+        <ol>
+            <li>刷新页面并重新测试</li>
+            <li>在浏览器控制台中查看是否有错误信息</li>
+            <li>尝试不同的滚动速度（从50开始）</li>
+            <li>重新加载扩展程序</li>
+            <li>检查manifest.json中的权限设置</li>
+        </ol>
+    </div>
+</body>
+</html>
